@@ -1,6 +1,7 @@
 # Object-Oriented Programming (OOP) Java Projects
 
-This repository contains five distinct Java projects designed to demonstrate key Object-Oriented Programming principles. These projects were developed as part of the coursework for the **M.Sc. in Applied Informatics**.
+This repository contains five distinct Java projects designed to demonstrate key Object-Oriented Programming principles. These projects were developed as part of the coursework for 
+the module **Programming – Software Engineering in Business** in the **M.Sc. in Applied Informatics** program at the University of Macedonia.
 
 ## Projects Overview
 
